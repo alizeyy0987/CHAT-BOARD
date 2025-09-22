@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Beauty Parlour Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="one">
+    <header class="two">
+      <h1>💕Nadia Beauty parlour💕</h1>
+      <p class="three"></p>
+    </header>
+
+    <main class="four">
+      <div id="messages" class="five">
+        <div class="six seven">Nadia: Assalamualaikum!💗Ap Booking, Price, ya Opening hours pouch sakta hnn.</div>
+      </div>
+
+      <div class="eight">
+        <input id="msg" type="text" placeholder="Yahan likhan please..." />
+        <button id="send">Send</button>
+      </div>
+    </main>
+
+    <footer class="nine">Nadia Beauty Parlour • Contact: 0321-2286008</footer>
+  </div>
+  <script>
+    document.getElementById("send").onclick = function() {
+      var input = document.getElementById("msg").value.trim();
+      var box = document.getElementById("messages");
+      if(input === "") {
+        alert("Pehle message type krann please!");
+      } else {
+        var u = document.createElement("div");
+        u.className = "six ten";
+        u.textContent = "You: " + input;
+        box.appendChild(u);
+        var b = document.createElement("div");
+        b.className = "six seven";
+        var low = input.toLowerCase();
+        if(low.indexOf("booking") !== -1 || low.indexOf("reserve") !== -1) {
+          b.textContent = "Nadia: Booking Monday To Friday 10am⏰ To 6pm⏰ hoti hai.";
+        } else if(low.indexOf("price") !== -1 || low.indexOf("cost") !== -1) {
+          b.textContent = "Nadia: Haircut 1000💇‍♀️, Styling 2200, Mehndi 1500, Party Makeup 2000💄, Nail art 1700💅, Body wax 1200🦵.";
+        } else if(low.indexOf("hello") !== -1 || low.indexOf("hi") !== -1 || low.indexOf("assalam") !== -1) {
+          b.textContent = "Nadia: Hello!🖐 Kaise madad kar saktii hu ma apki?";
+        } else if(low.indexOf("hours") !== -1 || low.indexOf("time") !== -1) {
+          b.textContent = "Nadia: Roz 10:00AM⏰ se 11:00PM⏰ tak khula rehta hai.";
+        } else {
+          b.textContent = "Nadia: Mazrat😔 — aap 'booking', 'price', 'hours', ya 'hello' try karein.";
+        }
+        box.appendChild(b);
+        document.getElementById("msg").value = "";
+        box.scrollTop = box.scrollHeight;
+      }
+    }
+  </script>
+</body>
+</html>

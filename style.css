@@ -1,0 +1,111 @@
+:root{
+  --pink:#ff7fbf;
+  --purple:#7b4cff;
+  --bg1:linear-gradient(135deg,var(--pink),var(--purple));
+  --glass: rgba(255,255,255,0.08);
+}
+*{
+    box-sizing:border-box;
+    font-family: sans-serif;
+}
+body,html{
+    height:100%;
+    margin:0;
+    background: 
+       url(rrr.jpg)
+    no-repeat center center/cover;
+    color:#fff;
+}
+
+.one{
+    max-width:420px;
+    margin:30px auto;
+    margin-top: 0;
+    background:rgba(255,255,255,0.06);
+    border-radius:16px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,0.25);
+}
+.two{
+    padding:18px;
+    text-align:center;
+    background:rgba(255,255,255,0.04);
+}
+.two h1{
+    margin:0;
+    font-size:20px;
+    letter-spacing:0.2px;
+
+}
+.three{
+    margin:6px 0 0;
+    font-size:13px;
+    opacity:0.9;
+}
+
+.four{
+    display:flex;
+    flex-direction:column;
+    height:520px;
+    padding:12px;
+}
+.five{
+    flex:1;
+    overflow:auto;
+    padding:12px;
+    display:flex;
+    flex-direction:column;
+    gap:10px
+}
+.six{
+    max-width:86%;
+    padding:10px 12px;
+    border-radius:12px;
+    background:var(--glass);
+    color:#fff;
+    font-size:14px;
+    line-height:1.2;
+}
+.ten{
+    align-self:flex-end;
+    background:rgba(255,255,255,0.16);
+    color:#2a0b2a;
+}
+.seven{
+    align-self:flex-start;
+    background:rgba(255,255,255,0.04);
+    border:1px solid rgba(255,255,255,0.03);
+}
+.eight{
+    display:flex;
+    gap:8px;
+    padding:8px 0;
+    align-items:center;
+}
+.eight input{
+    flex:1;
+    padding:10px 12px;
+    border-radius:999px;
+    border:1px solid rgba(255,255,255,0.06);
+    outline:none;
+    background:transparent;
+    color:#fff;
+}
+.eight input::placeholder{
+    color:rgba(255,255,255,0.7);
+}
+.eight button{
+    padding:10px 14px;
+    border-radius:12px;
+    border:none;
+    background:black;
+    color:#fff;
+    cursor:pointer;
+    font-weight:600;
+}
+.nine{
+    padding:10px;
+    text-align:center;
+    font-size:13px;
+    background:linear-gradient(90deg, rgba(0,0,0,0.06), rgba(0,0,0,0.02));
+}
